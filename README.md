@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Thato Lepelesana! 👋
 
-<!--
-**MargaretT-ux/MargaretT-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an App Developer and Educator specializing in EdTech frameworks for early childhood education and data-driven school management solutions. I combine React Native expertise with structured pedagogy to build engaging, impactful tools for young learners.
 
-Here are some ideas to get you started:
+### 🚀 What I Do
+- **EdTech Mobile Apps:** Developing interactive React Native templates for kindergarten and primary education.
+- **Data Analytics:** Utilizing Power Query and data frameworks to track student progress and optimize school operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🛠️ Tech Stack & Skills
+- **Frameworks & Languages:** React Native, React.js, JavaScript
+- **Data Tools:** Power Query, Data Analysis (Huawei ICT Academy)
+- **Pedagogical Approaches:** Total Physical Response (TPR), Scaffolding, Multi-Sensory Learning
+
+### 📱 Featured Projects (Templates Available for Schools)
+* **Junior Eduhost World** - An interactive early childhood learning adventure application featuring voice-guided paths.
+* **Eduhost Academy Empire** - A comprehensive educational framework and mobile app template designed for early-years academies.
+
+---
+*Deep thinker, continuous learner, and dedicated to building tech that empowers the next generation.*
+
+
 -->
